@@ -1,0 +1,1 @@
+{"name": "Ses Döküm Aracı", "short_name": "Ses Döküm", "lang": "tr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f2f4fb", "theme_color": "#221a4f", "icons": [{"src": "ikon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png"}]}
